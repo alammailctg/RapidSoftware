@@ -1,0 +1,71 @@
+[
+  {
+    "ContainingType": "RapidDapperProject.Features.Applications.SizeMastersController",
+    "Method": "Create",
+    "RelativePath": "api/SizeMasters/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "RapidDapperProject.Features.CQRSServiceImplementation.Command.CreateSizeMasterCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RapidDapperProject.Features.Applications.SizeMastersController",
+    "Method": "GetAll",
+    "RelativePath": "api/SizeMasters/get-all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lastId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RapidDapperProject.Features.Applications.SizeMastersController",
+    "Method": "GetById",
+    "RelativePath": "api/SizeMasters/get/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RapidDapperProject.Features.Applications.SizeMastersController",
+    "Method": "CreateOrUpdate",
+    "RelativePath": "api/SizeMasters/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RapidDapperProject.Features.CQRSServiceImplementation.Command.CreateUpdateSizeMasterCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
